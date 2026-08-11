@@ -1,0 +1,24 @@
+{
+  "name": "laros-unlock",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "onu-unlock": "./index.ts"
+  },
+  "scripts": {
+    "start": "bun run index.ts",
+    "unlock": "bun run index.ts",
+    "build": "bun build --compile --target=bun ./index.ts --outfile laros-unlock"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.7.0",
+    "picocolors": "^1.1.1"
+  }
+}
